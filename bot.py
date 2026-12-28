@@ -35,26 +35,11 @@ KEYWORDS = [
     "tính điểm",
     "ghi nhận điểm",
     "tích lũy điểm",
-    "minh chứng",
-    "share bài",
-    "chia sẻ bài",
-    "share",
-    "chế độ công khai",
-    "kèm hashtag",
-    "hashtag",
     "minigame",
-    "hoạt động xã hội",
-    "hđxh",
-    "mục 1",
-    "mục 2",
-    "mục 3",
-    "mục 4",
-    "mục 5",
-    "giấy chứng nhận",
-    "e-certificate",
-    "điền form điểm danh",
-    "tương tác",
 ]
+
+# Từ khóa loại trừ (nếu muốn chặn dạng bài nào thì bỏ dấu # và điền cụm từ vào)
+EXCLUDE_KEYWORDS = [
 
 # Từ khóa loại trừ (nếu muốn chặn dạng bài nào thì bỏ dấu # và điền cụm từ vào)
 EXCLUDE_KEYWORDS = [
