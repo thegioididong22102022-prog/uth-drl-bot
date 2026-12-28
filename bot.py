@@ -40,9 +40,6 @@ KEYWORDS = [
 
 # Từ khóa loại trừ (nếu muốn chặn dạng bài nào thì bỏ dấu # và điền cụm từ vào)
 EXCLUDE_KEYWORDS = [
-
-# Từ khóa loại trừ (nếu muốn chặn dạng bài nào thì bỏ dấu # và điền cụm từ vào)
-EXCLUDE_KEYWORDS = [
     # "tuyển sinh đại học",
 ]
 
